@@ -1,0 +1,10 @@
+package cond;
+
+public class EvenOddEx1 {
+
+    static void main(String[] args) {
+        int x = 2;
+        String result = (x % 2 == 0) ? "짝수" : "홀수";
+        System.out.println();
+    }
+}
