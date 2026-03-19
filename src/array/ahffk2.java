@@ -5,7 +5,7 @@ public class ahffk2 {
         int[][] number = {
                 {1, 2, 3},
                 {4, 5, 6},
-                {7, 8, 9}
+                {7, 8, 9}//1
         };
         int sum = 0;
         for (int i = 0; i < 3; i++) {
